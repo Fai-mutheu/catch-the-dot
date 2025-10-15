@@ -1,0 +1,49 @@
+body {
+  background-color: pink;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+#gameArea {
+  width: 90%;
+  height: 400px;
+  margin: 30px auto;
+  border: 3px solid hotpink;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  background-color: #ffe6f0;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.6);
+}
+
+.dot {
+  width: 40px;
+  height: 40px;
+  background-color: deeppink;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.dot:hover {
+  transform: scale(1.2);
+}
+
+button {
+  background-color: hotpink;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: deeppink;
+}
+
+

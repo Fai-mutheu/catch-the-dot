@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Dot 💖</title>
+    <link id="theme-css" rel="stylesheet" href="css/easy.css">
+</head>
+<body>
+    <h1>Catch the Dot 💕</h1>
+    <p id="score">Score: 0</p>
+    <button id="toggleMode">Switch to Hard Mode 💥</button>
+    <div id="gameArea"></div>
+
+    
+    <script src="scripts/easy.js"></script>
+    <script src="scripts/hard.js"></script>
+    <script>
+        let currentMode = "easy";
+        EasyMode.start();
+
+        const toggleBtn = document.getElementById("toggleMode");
+        toggleBtn.addEventListener("click", () => {
+            const cssLink = document.getElementById("theme-css");
+            if (currentMode === "easy") {
+                EasyMode.stop();
+                HardMode.start();
+                cssLink.href = "css/hard.css";
+                toggleBtn.textContent = "Switch to Easy Mode 🌸";
+                currentMode = "hard";
+            } else {
+                HardMode.stop();
+                EasyMode.start();
+                cssLink.href = "css/easy.css";
+                toggleBtn.textContent = "Switch to Hard Mode 💥";
+                currentMode = "easy";
+            }
+        });
+    </script>
+</body>
+</html>
